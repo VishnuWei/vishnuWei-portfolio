@@ -21,6 +21,31 @@ interface ProjectModalProps {
   onClose: () => void;
 }
 
+function LinkButton({ href, children }: { href: string; children: React.ReactNode }) {
+  if (!href || href === "#") {
+    return (
+      <button
+        type="button"
+        className="btn btn-sm btn-outline-secondary"
+        disabled
+        title="Coming soon"
+      >
+        {children}
+      </button>
+    );
+  }
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="btn btn-sm btn-outline-primary"
+    >
+      {children}
+    </a>
+  );
+}
+
 export default function ProjectModal({ project, onClose }: ProjectModalProps) {
   return (
     <div className="modal d-block" style={{ backgroundColor: "rgba(0,0,0,0.5)" }}>
@@ -72,15 +97,15 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
 
             <h6 className="fw-bold mb-3">Links</h6>
             <div className="d-flex gap-2 flex-wrap">
-              <a href={project.links.appStore} className="btn btn-sm btn-outline-primary">
+              <LinkButton href={project.links.appStore}>
                 <ExternalLink style={{ width: "16px", height: "16px" }} className="me-1" /> App Store
-              </a>
-              <a href={project.links.playStore} className="btn btn-sm btn-outline-primary">
+              </LinkButton>
+              <LinkButton href={project.links.playStore}>
                 <ExternalLink style={{ width: "16px", height: "16px" }} className="me-1" /> Play Store
-              </a>
-              <a href={project.links.github} className="btn btn-sm btn-outline-primary">
+              </LinkButton>
+              <LinkButton href={project.links.github}>
                 <GithubIcon /> GitHub
-              </a>
+              </LinkButton>
             </div>
           </div>
         </div>
