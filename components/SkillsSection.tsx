@@ -1,8 +1,8 @@
 const skillCategories = [
-  { title: "Mobile Development", skills: ["Flutter", "Dart", "Android", "iOS"] },
-  { title: "State Management", skills: ["BLoC", "Provider", "Riverpod", "Cubit"] },
-  { title: "Backend & APIs", skills: ["Firebase", "REST API", "GraphQL", "WebSockets"] },
-  { title: "Tools & DevOps", skills: ["Git", "GitHub", "CI/CD", "Agile"] },
+  { title: "Mobile Development", skills: ["Flutter", "Dart", "Android SDK", "iOS"] },
+  { title: "Architecture & State", skills: ["BLoC", "Provider", "Riverpod", "Clean Architecture", "MVVM"] },
+  { title: "Backend & Data", skills: ["Firebase", "Firestore", "SQLite", "REST API", "WebSocket"] },
+  { title: "Payments & DevOps", skills: ["Razorpay", "In-App Purchases", "Codemagic", "GitHub Actions"] },
 ];
 
 export default function SkillsSection() {

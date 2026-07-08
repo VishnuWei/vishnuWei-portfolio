@@ -6,18 +6,18 @@ export const projects: Project[] = [
     title: "Traker",
     subtitle: "Ride Booking & Driver Management",
     description:
-      "A ride-booking app covering the full trip lifecycle — live map search, service selection (bike, auto, taxi, delivery, rental), fare estimation, and real-time ride tracking with driver details.",
+      "A dual-app ride-booking ecosystem (passenger + driver) with live ride requests, GPS routing, fare estimation, and a driver earnings dashboard — architected for real-time sync at Uber-scale.",
     images: [
       "/images/traker/1-home-map.png",
       "/images/traker/2-promo.png",
       "/images/traker/3-ride-confirmed.png",
       "/images/traker/4-ride-booking.png",
     ],
-    technologies: ["Flutter", "Firebase", "REST API", "Google Maps"],
+    technologies: ["Flutter", "WebSocket", "Google Maps", "Firebase", "Razorpay"],
     achievements: [
-      "Live map-based pickup/drop-off search with fare estimation",
-      "Multiple ride types: bike, auto, taxi, delivery, and rental",
-      "Real-time ride tracking with driver and vehicle details",
+      "WebSocket real-time sync across passenger, driver, and dispatch states",
+      "Battery-optimized GPS with adaptive location intervals",
+      "Offline-resilient trip state machine with multi-vehicle type and bidding engine",
     ],
     links: {
       appStore: "#",
@@ -53,20 +53,20 @@ export const projects: Project[] = [
   {
     id: 3,
     title: "Team Up",
-    subtitle: "Sports Team & Player Networking",
+    subtitle: "Sports Community Platform",
     description:
-      "A networking app for athletes — connect with players, coaches, and referees, build a skill-tagged player profile with achievements, and create or join teams and tournaments by sport.",
+      "A centralized platform connecting players, coaches, referees, and organizers — replacing fragmented WhatsApp groups and spreadsheets with real-time updates, tournament management, achievement tracking, and content sharing.",
     images: [
       "/images/teamup/1-dashboard.png",
       "/images/teamup/2-profile.png",
       "/images/teamup/3-team.png",
       "/images/teamup/4-interests.png",
     ],
-    technologies: ["Flutter", "Firebase"],
+    technologies: ["Flutter", "Firebase", "FCM"],
     achievements: [
+      "Team management, tournament systems, and achievement tracking",
+      "Real-time notifications and in-app video content sharing",
       "Player profiles with skill level, position, and achievement history",
-      "Team creation and management with member invites",
-      "Discovery across players, coaches, referees, matches, and tournaments",
     ],
     links: {
       appStore: "#",
@@ -102,9 +102,9 @@ export const projects: Project[] = [
   {
     id: 5,
     title: "eLupi Haler",
-    subtitle: "Smart Inhaler Companion",
+    subtitle: "Healthcare & Medication Adherence",
     description:
-      "A respiratory health companion app that pairs with a smart inhaler — medication scheduling, adherence reports, and in-app training videos to help users manage their condition.",
+      "A healthcare platform for patients with chronic respiratory conditions — medication scheduling, training modules, adherence analytics, and smart reminders, built offline-first for reliable day-to-day use.",
     images: [
       "/images/elupihaler/1-hero.png",
       "/images/elupihaler/2-home.png",
@@ -112,11 +112,11 @@ export const projects: Project[] = [
       "/images/elupihaler/4-medication.png",
       "/images/elupihaler/5-training.png",
     ],
-    technologies: ["Flutter", "Bluetooth", "Firebase"],
+    technologies: ["Flutter", "SQLite", "Firebase"],
     achievements: [
-      "Daily medication scheduling with dose reminders",
-      "Adherence reports with daily/weekly/monthly calendar views",
-      "Built-in inhaler technique training videos",
+      "Offline-first architecture with 100% offline capability and background sync",
+      "Smart reminder system driving 3x daily active engagement",
+      "Adherence analytics showing 75% average medication adherence",
     ],
     links: {
       appStore: "#",

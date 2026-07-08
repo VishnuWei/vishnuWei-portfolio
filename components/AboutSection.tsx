@@ -1,6 +1,6 @@
 const stats = [
   { value: "10+", label: "Production Apps" },
-  { value: "4", label: "Years Experience" },
+  { value: "3+", label: "Years Experience" },
   { value: "40%", label: "Crash Reduction" },
   { value: "80%+", label: "Test Coverage" },
 ];
@@ -27,7 +27,7 @@ export default function AboutSection() {
           </div>
           <div className="col-lg-8">
             <p className="lead">
-              I&apos;m a Senior Flutter Developer with <strong>4 years of hands-on experience</strong>{" "}
+              I&apos;m a Senior Flutter Developer with <strong>3+ years of hands-on experience</strong>{" "}
               shipping 10+ production applications to Google Play Store and Apple App Store.
             </p>
             <p>
