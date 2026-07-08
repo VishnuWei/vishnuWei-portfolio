@@ -27,7 +27,7 @@ export default function AboutSection() {
           </div>
           <div className="col-lg-8">
             <p className="lead">
-              I&apos;m a Senior Flutter Developer with <strong>3+ years of hands-on experience</strong>{" "}
+              I&apos;m a Senior Flutter Developer with <strong>4+ years of hands-on experience</strong>{" "}
               shipping 10+ production applications to Google Play Store and Apple App Store.
             </p>
             <p>
